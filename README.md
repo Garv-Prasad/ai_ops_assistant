@@ -54,3 +54,4 @@ Provide a natural-language query, for example:
 Find popular Python AI repositories and weather in Bangalore
 
 Click “Execute”."# ai_ops_assistant" 
+"# ai_ops_assistant_project" 
